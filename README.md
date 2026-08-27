@@ -1,6 +1,7 @@
 # Dotfiles
 
-This repository contains personal configuration files for **tmux** (`.tmux.conf`) and **Vim** (`.vimrc`).
+This repository contains personal configuration files for **tmux** (`.tmux.conf`)
+and **Vim** (`.vimrc`).
 
 ---
 
@@ -53,35 +54,44 @@ This repository contains personal configuration files for **tmux** (`.tmux.conf`
     * `NERDTree` - File explorer
     * `fzf.vim` / `CtrlP` / `Command-T` - Fuzzy finding
     * `vimagit` / `vim-gitgutter` - Git integration
-    * `vim-airline` / `vim-airline-themes` / `vim-devicons` - Status line & file icons
+    * `vim-airline` / `vim-airline-themes` / `vim-devicons` - Status line
+      & file icons
     * Language plugins: `vim-ruby`, `vim-rails`, `vim-javascript`, `emmet-vim`
-    * Utilities: `vim-autoformat`, `vim-multiple-cursors`, `vim-vinegar`, `vim-startify`
+    * Utilities: `vim-autoformat`, `vim-multiple-cursors`, `vim-vinegar`,
+      `vim-startify`
 
 ---
 
 ## Installation & Usage
 
 1. **Clone the repository:**
+
    ```bash
    git clone https://github.com/your-username/dotfiles.git ~/.dotfiles
    cd ~/.dotfiles
    ```
 
 2. **Symlink configuration files to your home directory:**
+
    ```bash
    ln -sf ~/.dotfiles/.tmux.conf ~/.tmux.conf
    ln -sf ~/.dotfiles/.vimrc ~/.vimrc
    ```
 
 3. **Install Vim plugins using Vundle:**
+
    * Clone Vundle if not already installed:
+
      ```bash
      git clone https://github.com/VundleVim/Vundle.vim.git ~/.vim/bundle/Vundle.vim
      ```
+
    * Open Vim and install plugins:
+
      ```vim
      :PluginInstall
      ```
 
 4. **Reload tmux configuration:**
+
    * Inside a tmux session, press `Ctrl-a` followed by `r`.
